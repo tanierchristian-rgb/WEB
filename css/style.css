@@ -1,5 +1,6 @@
 :root {
   --jaune: #ddc32c;
+  --blanc: #ffffff;
   --bleu-fonce: #135b8b;
   --noir: #050000;
   --fond: #FFF1DE;
@@ -8,7 +9,7 @@
 }
 
 body {
-    
+    margin: 0;
     font-family: Arial, helvetica, sans-serif;
     font-size: 18PX;
     line-height: 1.5;
@@ -17,7 +18,7 @@ body {
 }
 
 main {
-    max-width: 1160px;
+    max-width: 1260px;
     margin: 0 auto;
     padding: 24px;
 }
@@ -47,6 +48,11 @@ header h1 {
     font-size: 50px;
 }
 
+footer {
+    padding: 20px;
+    text-align: center;
+}
+
 .presentation {
     display: flex;
     align-items: center;
@@ -69,8 +75,8 @@ th, td {
 }
 
 th {
-    background-color: var(--bleu-fonce);
-    color: var(--noir);
+    background-color: var(--marron);
+    color: var(--blanc);
 }
 
 nav ul {
@@ -103,7 +109,7 @@ li {
 }
 
 #formcontact {
-    background-color: var(--noir);
+    background-color: var(--blanc);
 }
 
 form button {
@@ -225,4 +231,12 @@ html { scroll-behavior: smooth; }
 .btn-sombre:hover {
     background-color: var(--noir);
     color: var(--fond);
+}
+
+.bg-1 {
+  background-color: rgb(90, 27, 16);
+}
+
+.btn-sombre {
+  margin-left: auto;
 }

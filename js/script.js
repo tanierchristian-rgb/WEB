@@ -34,10 +34,10 @@ console.log(message);
 
 const titreA = document.querySelector("#titre-accueil");
 if (titreA) {
-    titreA.textContent = `${message}, bienvenue`;
+    titreA.textContent = `${message}, bienvenue dans mon protfolio !`;
 }
 
-const projets = ["Portfolio responsive", "Application météo", "Interface 3D"];
+const projets = ["Portfolio responsive", "A venir...", "A venir..."];
 const titreProjets = document.querySelector("#titre-projets");
 
 if (titreProjets) {

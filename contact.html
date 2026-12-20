@@ -11,12 +11,18 @@
     <title>Contact</title>
 </head>
 <body>
-    <nav class="navbar md:navbar-expand bg-1">
+  <nav class="navbar md:navbar-expand bg-1">
   <div class="container-fluid">
-    <a class="navbar-brand" href="index.html">Christian TANIER</a>
-    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarDrawer" aria-controls="navbarDrawer" aria-label="Toggle navigation">
+    <a class="navbar-brand" href="index.html"><h1>Christian TANIER</h1></a>
+    <button class="btn-icon navbar-toggler" type="button" 
+     data-bs-toggle="drawer" 
+     data-bs-target="#navbarDrawer" 
+     aria-controls="navbarDrawer" 
+     aria-label="Toggle navigation">
       <span class="navbar-toggler-icon" aria-hidden="true"></span>
-    </button>
+    </button>    
+
+
     <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
       <div class="drawer-header">
         <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
@@ -25,55 +31,55 @@
       <div class="drawer-body mb-2 md:mb-0">
         <ul class="nav navbar-nav me-auto">
           <li class="nav-item">
-            <a class="nav-link active" aria-current="page" href="index.html">Accueil</a>
+            <a class="nav-link" href="index.html"><h4>Accueil</h4></a>
           </li>
           <li class="nav-item">
-            <a class="nav-link" href="projets.html">Projets</a>
+            <a class="nav-link active" aria-current="page" href="projets.html"><h4>Projets</h4></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="contact.html"><h4>Contact</h4></a>
           </li>
           <li class="nav-item">
             <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">
               Menu
             </button>
             <div class="menu">
-              <a class="menu-item" href="index.html">Accueil</a>
-              <a class="menu-item" href="projets.html">Projets</a>
-              <a class="menu-item" href="contact.html">Contact</a>
+              <a class="menu-item" href="https://github.com/tanierchristian-rgb">github</a>
             </div>
-        </li>
+          </li>    
+          
         </ul>
-      </div>
+      </div><header>
+      <button class="btn-sombre" type="button">Mode sombre</button>
+    </header>
     </dialog>
   </div>
-</nav>
-    <header>
-        <h1>Contact</h1>
-        <nav>
-             <ul>
-                <li><a href="index.html"><h4>Accueil</h4></a></li>
-                <li><a href="projets.html"><h4>Projets</h4></a></li>
-                <li><a href="contact.html"><h4>Contact</h4></a></li>
-             </ul>
-        </nav>
-        <button class="btn-sombre" type="button">Mode sombre</button>
-    </header>
+  </nav>
+    <main class="container py-4">
+        <h2 class="text-center mb-4"><strong>Contactez-nous</strong></h2>
 
-    <main class="container">
-        <h2>contactez nous</h2>
+        <form id="contactform"d-flex flex-column gap-5  >
+          <div class="mb-3">
+            <label for="name"class="form-label">Nom:</label><br>
+            <input type="text"  class="form-control"id="name" name="name"><br>
+          </div>
 
-        <form id="contactform">
-            <label for="name">Nom:</label><br>
-            <input type="text" id="name" name="name"><br>
+          <div class="mb-3"></div>
+            <label for="prenom"class="form-label">Prénom:</label><br>
+            <input type="text"  class="form-control"id="prenom" name="prenom"><br>
+          </div>
+          
+          <div class="mb-3"></div>
+            <label for="email"class="form-label">Email:</label><br>
+            <input type="email"  class="form-control"id="email" name="email"><br> <br>
+          </div>
 
-            <label for="prenom">Prénom:</label><br>
-            <input type="text" id="prenom" name="prenom"><br>
-
-            <label for="email">Email:</label><br>
-            <input type="email" id="email" name="email"><br> <br>
-            
+          <div class="mb-3">
             <label>Vous pouvez me contactez pour:</label><br>
             <input type="checkbox" id="formation" name="besoin"/><label for="formation">Formation</label><br>
             <input type="checkbox" id="developpement" name="besoin"/><label for="developpement">Développement</label><br>
             <input type="checkbox" id="consulting" name="besoin"/><label for="consulting">Consulting</label><br> <br>
+          </div>
 
             <label>Vous êtes:</label><br>
             <input type="radio" id="etudiant" name="catégorie" value="particulier"/><label for="etudiant">Etudiant</label><br>
@@ -81,17 +87,27 @@
             <input type="radio" id="chaumage" name="catégorie" value="association"/><label for="chaumage">Chaumage</label><br><br>
 
             <label>Selectionnez votre arrondissement</label>
-            <select name="arrondissement" id="arrondissement">
+            <select name="arrondissement" id="arrondissement"class="form-label">
                 <option value="1">1er arrondissement</option>
                 <option value="2">2e arrondissement</option>
                 <option value="3">3e arrondissement</option>
             </select><br><br>
 
             <label for="message">Message:</label><br>
-            <textarea id="message" name="message"></textarea><br>
+            <textarea id="message" name="message"></textarea><br><br>
 
-            <button type="submit">ENVOYEZ</button>
-        </form>
+            <button class="btn-solid theme-primary">ENVOYEZ</button>
+        </form></div>
+
+  </form>
+  <p class="text-center mt-4">
+    <a href="https://github.com/Monde-platine" class="btn btn-outline-info">Mon GitHub</a>
+</p>
+
+
+
+
+
     </main>
 
     <footer>

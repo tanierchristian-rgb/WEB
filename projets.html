@@ -11,37 +11,68 @@
     <title>Projets</title>
 </head>
 <body>
-    <header>
-      <h1>Christian Tanier</h1>
-      <nav>
-        <ul>
-          <li><a href="index.html"><h4>Accueil</h4></a></li>
-          <li><a href="projets.html" class="active"><h4>Projets</h4></a></li>
-          <li><a href="contact.html"><h4>Contact</h4></a></li>
-        </ul>
-      </nav>
-      <button class="btn-sombre" type="button">Mode sombre</button>
-    </header>
+  <nav class="navbar md:navbar-expand bg-1">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="index.html"><h1>Christian TANIER</h1></a>
+    <button class="btn-icon navbar-toggler" type="button" 
+     data-bs-toggle="drawer" 
+     data-bs-target="#navbarDrawer" 
+     aria-controls="navbarDrawer" 
+     aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon" aria-hidden="true"></span>
+    </button>    
 
+
+    <dialog class="drawer drawer-end" id="navbarDrawer" aria-labelledby="navbarDrawerLabel">
+      <div class="drawer-header">
+        <h5 class="drawer-title" id="navbarDrawerLabel">Menu</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+      </div>
+      <div class="drawer-body mb-2 md:mb-0">
+        <ul class="nav navbar-nav me-auto">
+          <li class="nav-item">
+            <a class="nav-link" href="index.html"><h4>Accueil</h4></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="projets.html"><h4>Projets</h4></a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="contact.html"><h4>Contact</h4></a>
+          </li>
+          <li class="nav-item">
+            <button class="nav-link" type="button" data-bs-toggle="menu" aria-expanded="false">Menu</button>
+            <div class="menu">
+              <a class="menu-item" href="https://github.com/tanierchristian-rgb">github</a>
+            </div>
+          </li>
+        </ul>
+      </div><header>
+<button class="btn-sombre" type="button">Mode sombre</button>
+    </header>
+    </dialog>
+  </div>
+</nav>
   <main>
-    <h2 id="titre-projets">Mes projets</h2>
+    <h2 id="titre-projets"><strong>Mes projets</strong></h2>
     <section class="projets">
       <article class="projet vedette">
         <h3>Portfolio responsive</h3>
         <p>Création d'un portfolio accessible sur ordinateur, tablette et téléphone ( sur n'importe quel support ).</p>
-        <a href="#">Voir le projet</a>
+        <a href="https://github.com/tanierchristian-rgb/WEB.git">Voir le projet</a>
+      </article>
+
+      <article class="projet">
+        <h3>Projet final GitHub, Linux et Docker</h3>
+        <p>
+          Il s'agit d'un musée déployé avec Docker, en équipe avec Rodney Bunga et Noah Muller : issues, branches, pull requests, reviews, scripts Bash de déploiement et de statistiques.
+          Outils : GitHub, Linux, Docker, HTML, CSS</p>
+        <a href="https://github.com/NRC-projectIA/projet-final.git">Voir le projet</a>
       </article>
 
       <article class="projet">
         <h3>A venir...</h3>
         <p>Présentation des futurs projets prochainement.</p>
-        <a href="#">Voir le projet</a>
-      </article>
-
-      <article class="projet">
-        <h3>A venir...</h3>
-        <p>Présentation des futurs projets prochainement.</p>
-        <a href="#">Voir le projet</a>
+        <a href="assets/Banana-Single.jpg">Voir le projet</a>
       </article>
     </section>
   </main>
